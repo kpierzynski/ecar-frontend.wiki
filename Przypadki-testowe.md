@@ -104,10 +104,6 @@ User   Story | Id | Test | Warunki wstepne | Lista krokow | Warunki koncowe /   
   | 2.3 | Wysylanie natychmiastowo   dodanych e-maili | Istnieje conajmniej 1 rekord w   bazie danych | 1. Otworz VIEW ALL     2. Kliknij na wybrany e- mail     3. Kliknij Send now | Wybrany e-mail zostal   usuniety | Sprint2 | Done
 3   Użytkownik powinien być poinformowany o wysłaniu powiadomienia przez system, | 3.1 | Status wysłane | Istnieje conajmniej 1 rekord w   bazie danych | 1. Otworz VIEW ALL     2. Kliknij na wybrany e- mail     3. Kliknij Send now | Ikona na wybranym mailu zmienia   sie na "check mail" | Sprint2 | Done
 4.   System powinien pozwalać na wybór szablonu (templatki) wiadomości, skracając   czas pisania przez użytkownika, | 4.1 | Uzycie templatek przy budowie   maila |   | 1. Otworz ADD NEW     2. Uzupelnij Checkboxy: rodzaj wizyty, typ ukladu     3. Kliknij Send | Adresat otrzymal e- mail z   informacjami wybranymi przez checkboxy | Sprint3 | Done
-  |   |   |   |   |   |   |  
-  |   |   |   |   |   |   |  
-
-
 
 </body>
 
